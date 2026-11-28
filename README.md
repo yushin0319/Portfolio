@@ -14,8 +14,8 @@
 
 ```
 index.html   ページ本体（nav + 6 セクション）
-styles.css   スタイル（392 行）
-script.js    インタラクション（107 行）
+styles.css   スタイル
+script.js    インタラクション
 ```
 
 ## セクション
